@@ -1,0 +1,7 @@
+node_modules/
+.yarn/
+*.log
+.env
+.DS_Store
+auth_info*/
+*.tgz
