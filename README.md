@@ -39,7 +39,7 @@
 >
 > Thank you. 🤍
 
-☕ For donation: [Saweria](https://saweria.co/itsliaaa)
+☕ For donation: [Saweria](https://saweria.co/dhilzzkz)
 
 ### 📋 Table of Contents
 - [📋 Table of Contents](#-table-of-contents)
