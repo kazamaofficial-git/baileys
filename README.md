@@ -117,7 +117,6 @@
    - [🔐 Privacy Management](#-privacy-management)
    - [📡 Events](#-events)
 - [🗂️ Project Structure](#%EF%B8%8F-project-structure)
-- [🚀 Try the Bot](#-try-the-bot)
 - [📦 Fork Base](#-fork-base)
 - [📣 Credits](#-credits)
 
@@ -2070,16 +2069,6 @@ baileys/
 ```
 
 Run `npm run verify` to check that every relative import resolves and every module ships a type declaration.
-
-### 🚀 Try the Bot
-
-A Simple WhatsApp Bot Built with Zapo.
-
-👉🏻 [@itsliaaa/starseed](https://github.com/itsliaaa/starseed#readme)
-
-A toolkit for building WhatsApp bots with Zapo.
-
-👉🏻 [@itsliaaa/starforge](https://www.npmjs.com/package/@itsliaaa/starforge)
 
 ### 📦 Fork Base
 
